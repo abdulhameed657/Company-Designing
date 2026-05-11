@@ -1,7 +1,7 @@
 # Company-Designing
 A collection of high-quality banner design templates created using modern graphic design techniques. Suitable for printing, advertising, and digital promotions.
 
-![image alt](https://github.com/abdulhameed657/Shop-Branding/blob/main/01%20120x176.jpg?raw=true)
+![image alt](https://github.com/abdulhameed657/Company-Designing/blob/main/Icon%20Food%20Court%20Banner%20Green.jpg.jpeg?raw=true)
 
 
 
